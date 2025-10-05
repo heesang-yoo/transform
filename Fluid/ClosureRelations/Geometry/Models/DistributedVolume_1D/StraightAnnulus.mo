@@ -27,6 +27,7 @@ model StraightAnnulus
     final surfaceAreas=transpose({fill(surfaceArea[i]/nV,nV) for i in 1:nSurfaces}),
     final angles=fill(angle,nV),
     final dheights=fill(dheight/nV, nV));
-  annotation (Icon(coordinateSystem(preserveAspectRatio=false)), Diagram(
+  annotation (Documentation(info="A specialized annulus model for uniform radii and length, automatically divided into equal segments."),
+        Icon(coordinateSystem(preserveAspectRatio=false)), Diagram(
         coordinateSystem(preserveAspectRatio=false)));
 end StraightAnnulus;

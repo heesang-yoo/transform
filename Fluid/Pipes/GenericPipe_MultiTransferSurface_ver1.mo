@@ -358,6 +358,7 @@ protected
   SIadd.ExtraPropertyFlowRate mC_flows_traceMassTransferSum[nV,Medium.nC] = {{sum(traceMassTransfer.mC_flows[i,:,k]) for k in 1:Medium.nC} for i in 1:nV};
 
 equation
+
   // Source/sink terms for balance equations
   for i in 1:nV loop
     mbs[i] = m_flows[i] - m_flows[i + 1];
@@ -365,6 +366,7 @@ equation
     mXibs[i, :] = mXi_flows[i, :] - mXi_flows[i + 1, :];
     mCbs[i, :] =mC_flows [i, :] -mC_flows [i + 1, :] + mC_flows_traceMassTransferSum[i,:] + internalTraceGen.mC_flows[i, :]/nParallel;
   end for;
+
   // Heat Transfer connections
   connect(heatPorts_int,heatTransfer.heatPorts);
   connect(heatTransfer.heatPorts, heatPorts)
@@ -382,6 +384,7 @@ equation
       end for;
     end for;
   end if;
+
   // Trace Mass Transfer connections
   connect(traceMassTransfer.massPorts, massPorts)
     annotation (Line(points={{-52,60},{-40,60}},          color={0,140,72}));
@@ -413,6 +416,7 @@ equation
       inStream(port_b.h_outflow),
       inStream(port_b.Xi_outflow));
   end if;
+
   // Distributed flow quantities, upwind discretization
   H_flows[1] = semiLinear(
     port_a.m_flow,
@@ -452,8 +456,7 @@ equation
     port_b.m_flow,
     inStream(port_b.C_outflow),
     Cs[nV, :])/nParallel;
-  // Wb_flow = v*A*dpdx + v*F_fric
-  //         = v*A*dpdx + v*A*flowModel.dp_fg - v*A*dp_grav
+
   if calc_Wb then
    if nV == 1 or useLumpedPressure then
      Wb_flows = geometry.dxs*((vs*geometry.dxs)*(geometry.crossAreas*geometry.dxs)*((port_b.p - port_a.p) + sum(flowModel.dps_fg) - g_n*(geometry.dheights*mediums.d)));
@@ -482,6 +485,7 @@ equation
   else
     Wb_flows = zeros(nV);
   end if;
+
   /*##########################################################################*/
   /*                    Dimension-1 Flow Model Definitions                    */
   /*##########################################################################*/
