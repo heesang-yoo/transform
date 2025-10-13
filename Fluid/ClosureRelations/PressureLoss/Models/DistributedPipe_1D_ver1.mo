@@ -1,5 +1,7 @@
 within TRANSFORM.Fluid.ClosureRelations.PressureLoss.Models;
 package DistributedPipe_1D_ver1
+  " 중력이 배열 "
+
   extends Icons.VariantsPackage;
   partial model PartialDistributedStaggeredFlow
     import Modelica.Fluid.Types.Dynamics;

@@ -1,5 +1,7 @@
 within TRANSFORM.Fluid.Pipes;
 model GenericPipe_MultiTransferSurface_ver1
+  " GenericPipe_MultiTransferSurface와 같지만 중력가속도가 g_eff 배열 "
+
   import TRANSFORM.Math.linspace_1D;
   import TRANSFORM.Math.linspaceRepeat_1D;
   import TRANSFORM.Fluid.Types.LumpedLocation;
@@ -129,7 +131,7 @@ model GenericPipe_MultiTransferSurface_ver1
     final vs=vsFM,
     final dps_start=dps_start,
     final m_flows_start=m_flowsFM_start,
-    final g_eff=g_eff,
+    final g_eff=g_effFM,
     final Ts_wall = Ts_wallFM,
     final allowFlowReversal=allowFlowReversal) "Conduction Model"
     annotation (Placement(transformation(extent={{-58,82},{-42,98}}, rotation=0)));
@@ -343,6 +345,8 @@ model GenericPipe_MultiTransferSurface_ver1
   parameter Boolean showDesignFlowDirection = true annotation(Dialog(tab="Visualization"));
   extends TRANSFORM.Utilities.Visualizers.IconColorMap(showColors=systemTF.showColors, val_min=systemTF.val_min,val_max=systemTF.val_max, val=summary.T_effective);
   parameter Boolean calc_Wb = true "= false to not calculate p*der(V) [Wb_flows] for energy equation" annotation(Dialog(tab="Advanced"));
+  SI.Acceleration g_effFM[nFM] = fill(Modelica.Constants.g_n, nFM)  "Effective acceleration (e.g. gravity or 6DOF body acceleration)";
+
 protected
   HeatAndMassTransfer.Interfaces.HeatPort_State[nV,geometry.nSurfaces] heatPorts_int;
   Medium.ThermodynamicState[nFM + 1] statesFM "state vector for flowModel model";
@@ -459,7 +463,7 @@ equation
 
   if calc_Wb then
    if nV == 1 or useLumpedPressure then
-     Wb_flows = geometry.dxs*((vs*geometry.dxs)*(geometry.crossAreas*geometry.dxs)*((port_b.p - port_a.p) + sum(flowModel.dps_fg) - g_n*(geometry.dheights*mediums.d)));
+     Wb_flows = geometry.dxs*((vs*geometry.dxs)*(geometry.crossAreas*geometry.dxs)*((port_b.p - port_a.p) + sum(flowModel.dps_fg) - g_eff[nV]*(geometry.dheights*mediums.d)));
    else
      if exposeState_a and exposeState_b or exposeState_a and not exposeState_b then
        Wb_flows[2:nV - 1] = {vs[i]*geometry.crossAreas[i]*((mediums[i + 1].p - mediums[i - 1].p)/2 + (flowModel.dps_fg[i - 1] + flowModel.dps_fg[i])/2 - g_eff[i]*geometry.dheights[i]*mediums[i].d) for i in 2:nV - 1};
