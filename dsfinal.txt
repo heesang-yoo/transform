@@ -141,65 +141,6 @@ system.m_flow_nominal
 system.eps_m_flow
 system.dp_small
 system.m_flow_small
-boundary.showName
-boundary.nPorts
-boundary.medium.p
-boundary.medium.d
-boundary.medium.T
-boundary.medium.X[1]
-boundary.medium.u
-boundary.medium.R_s
-boundary.medium.MM
-boundary.medium.state.phase
-boundary.medium.state.p
-boundary.medium.preferredMediumStates
-boundary.medium.standardOrderComponents
-boundary.medium.T_degC
-boundary.medium.p_bar
-boundary.medium.sat.psat
-boundary.medium.sat.Tsat
-boundary.ports[1].m_flow
-boundary.ports[1].p
-boundary.ports[1].h_outflow
-boundary.flowDirection
-boundary.use_p_in
-boundary.use_T_in
-boundary.use_X_in
-boundary.use_C_in
-boundary.p
-boundary.T
-boundary.X[1]
-boundary.p_in_internal
-boundary.T_in_internal
-boundary.X_in_internal[1]
-massflowsink1.showName
-massflowsink1.nPorts
-massflowsink1.medium.d
-massflowsink1.medium.T
-massflowsink1.medium.X[1]
-massflowsink1.medium.u
-massflowsink1.medium.R_s
-massflowsink1.medium.MM
-massflowsink1.medium.state.phase
-massflowsink1.medium.preferredMediumStates
-massflowsink1.medium.standardOrderComponents
-massflowsink1.medium.T_degC
-massflowsink1.medium.p_bar
-massflowsink1.medium.sat.Tsat
-massflowsink1.ports[1].m_flow
-massflowsink1.ports[1].p
-massflowsink1.ports[1].h_outflow
-massflowsink1.flowDirection
-massflowsink1.use_m_flow_in
-massflowsink1.use_T_in
-massflowsink1.use_X_in
-massflowsink1.use_C_in
-massflowsink1.m_flow
-massflowsink1.T
-massflowsink1.X[1]
-massflowsink1.m_flow_in_internal
-massflowsink1.T_in_internal
-massflowsink1.X_in_internal[1]
 circular_pipe.summary.T_effective
 circular_pipe.summary.T_max
 circular_pipe.summary.xpos[1]
@@ -207,6 +148,7 @@ circular_pipe.summary.xpos[2]
 circular_pipe.summary.xpos_norm[1]
 circular_pipe.summary.xpos_norm[2]
 circular_pipe.allowFlowReversal
+circular_pipe.port_a.m_flow
 circular_pipe.port_a.p
 circular_pipe.port_b.m_flow
 circular_pipe.nParallel
@@ -422,6 +364,7 @@ circular_pipe.m_flowsFM_start[1]
 circular_pipe.Ts_wallFM_start[1]
 circular_pipe.Ts_wallFM_start[2]
 circular_pipe.state_a.phase
+circular_pipe.state_a.h
 circular_pipe.state_a.d
 circular_pipe.state_a.T
 circular_pipe.state_a.p
@@ -539,6 +482,63 @@ circular_pipe.mediums[1].standardOrderComponents
 circular_pipe.mediums[1].T_degC
 circular_pipe.mediums[1].p_bar
 circular_pipe.mediums[1].sat.Tsat
+boundary.showName
+boundary.nPorts
+boundary.medium.p
+boundary.medium.d
+boundary.medium.T
+boundary.medium.X[1]
+boundary.medium.u
+boundary.medium.R_s
+boundary.medium.MM
+boundary.medium.state.phase
+boundary.medium.state.p
+boundary.medium.preferredMediumStates
+boundary.medium.standardOrderComponents
+boundary.medium.T_degC
+boundary.medium.p_bar
+boundary.medium.sat.psat
+boundary.medium.sat.Tsat
+boundary.ports[1].p
+boundary.flowDirection
+boundary.use_p_in
+boundary.use_T_in
+boundary.use_X_in
+boundary.use_C_in
+boundary.p
+boundary.T
+boundary.X[1]
+boundary.p_in_internal
+boundary.T_in_internal
+boundary.X_in_internal[1]
+massflowsink1.showName
+massflowsink1.nPorts
+massflowsink1.medium.d
+massflowsink1.medium.T
+massflowsink1.medium.X[1]
+massflowsink1.medium.u
+massflowsink1.medium.R_s
+massflowsink1.medium.MM
+massflowsink1.medium.state.phase
+massflowsink1.medium.preferredMediumStates
+massflowsink1.medium.standardOrderComponents
+massflowsink1.medium.T_degC
+massflowsink1.medium.p_bar
+massflowsink1.medium.sat.Tsat
+massflowsink1.ports[1].m_flow
+massflowsink1.ports[1].p
+massflowsink1.ports[1].h_outflow
+massflowsink1.flowDirection
+massflowsink1.use_m_flow_in
+massflowsink1.use_T_in
+massflowsink1.use_X_in
+massflowsink1.use_C_in
+massflowsink1.m_flow
+massflowsink1.T
+massflowsink1.X[1]
+massflowsink1.m_flow_in_internal
+massflowsink1.T_in_internal
+massflowsink1.X_in_internal[1]
 _GlobalScope.Modelica.Media.Water.WaterIF97_ph.fluidConstants[1].molarMass
 _GlobalScope.Modelica.Media.Water.WaterIF97_ph.fluidConstants[1].criticalTemperature
 _GlobalScope.Modelica.Media.Water.WaterIF97_ph.fluidConstants[1].criticalPressure
@@ -665,127 +665,9 @@ double initialValue(484,6)
   1   280   # system.dp_small
  -1  1.0000000000000000E-02       0                 1.0000000000000000E+100
   1   280   # system.m_flow_small
- -1       1                       0                       0                
-  1   281   # boundary.showName
- -2       1                       0                       0                
-  6   258   # boundary.nPorts
- -2  1.0000000000000000E+06       0                 1.0000000000000000E+100
-  6   256   # boundary.medium.p
- -2  9.9861227266492858E+02       0                  100000                
-  6   256   # boundary.medium.d
- -2  2.9317177529042158E+02  2.7314999999999998E+02  2.2731500000000001E+03
-  6   256   # boundary.medium.T
- -2       1                       0                       1                
-  6   256   # boundary.medium.X[1]
- -2  8.3857075579229830E+04 -1.0000000000000000E+08  1.0000000000000000E+08
-  6   256   # boundary.medium.u
- -2  4.6152311573456689E+02       0                  1.0000000000000000E+07
-  6   256   # boundary.medium.R_s
- -2  1.8015268000000001E-02  1.0000000000000000E-03  2.5000000000000000E-01
-  6   256   # boundary.medium.MM
- -2       1                       0                       2                
-  6   258   # boundary.medium.state.phase
- -2  1.0000000000000000E+06  6.1165700000000004E+02  1.0000000000000000E+08
-  6   256   # boundary.medium.state.p
- -2       0                       0                       0                
-  6   257   # boundary.medium.preferredMediumStates
- -2       1                       0                       0                
-  6   257   # boundary.medium.standardOrderComponents
- -2  2.0021775290421601E+01       0                       0                
-  6   256   # boundary.medium.T_degC
- -2      10                       0                       0                
-  6   256   # boundary.medium.p_bar
- -2  1.0000000000000000E+06  6.1165700000000004E+02  1.0000000000000000E+08
-  6   256   # boundary.medium.sat.psat
- -2  4.5303563239146672E+02  2.7314999999999998E+02  2.2731500000000001E+03
-  6   256   # boundary.medium.sat.Tsat
- -2  1.6386688372199698E-07 -100000                  9.9999999999999995E+59
-  6   388   # boundary.ports[1].m_flow
- -2  1.0000000000000000E+06  6.1165700000000004E+02  1.0000000000000000E+08
-  6   260   # boundary.ports[1].p
- -2  8.4858465235028241E+04 -1.0000000000000000E+10  1.0000000000000000E+10
-  6   260   # boundary.ports[1].h_outflow
- -2       3                       1                       3                
-  6  1282   # boundary.flowDirection
- -2       0                       0                       0                
-  6   769   # boundary.use_p_in
- -2       0                       0                       0                
-  6   769   # boundary.use_T_in
- -2       0                       0                       0                
-  6   769   # boundary.use_X_in
- -2       0                       0                       0                
-  6   769   # boundary.use_C_in
- -2  1.0000000000000000E+06  6.1165700000000004E+02  1.0000000000000000E+08
-  6   256   # boundary.p
- -2  2.9314999999999998E+02  2.7314999999999998E+02  2.2731500000000001E+03
-  6   256   # boundary.T
- -2       1                       0                       1                
-  6   256   # boundary.X[1]
- -2  1.0000000000000000E+06       0                       0                
-  6  1280   # boundary.p_in_internal
- -2  2.9314999999999998E+02       0                       0                
-  6  1280   # boundary.T_in_internal
- -2       1                       0                       0                
-  6  1280   # boundary.X_in_internal[1]
- -1       1                       0                       0                
-  1   281   # massflowsink1.showName
- -2       1                       0                       0                
-  6   258   # massflowsink1.nPorts
- -2  9.9829573454497472E+02       0                  100000                
-  6   256   # massflowsink1.medium.d
- -2  2.9317285518966986E+02  2.7314999999999998E+02  2.2731500000000001E+03
-  6   256   # massflowsink1.medium.T
- -2       1                       0                       1                
-  6   256   # massflowsink1.medium.X[1]
- -2  8.3899039964221651E+04 -1.0000000000000000E+08  1.0000000000000000E+08
-  6   256   # massflowsink1.medium.u
- -2  4.6152311573456689E+02       0                  1.0000000000000000E+07
-  6   256   # massflowsink1.medium.R_s
- -2  1.8015268000000001E-02  1.0000000000000000E-03  2.5000000000000000E-01
-  6   256   # massflowsink1.medium.MM
- -2       1                       0                       2                
-  6   322   # massflowsink1.medium.state.phase
- -2       0                       0                       0                
-  6   257   # massflowsink1.medium.preferredMediumStates
- -2       1                       0                       0                
-  6   257   # massflowsink1.medium.standardOrderComponents
- -2  2.0022855189669883E+01       0                       0                
-  6   256   # massflowsink1.medium.T_degC
- -2  3.0766592524156047E+00       0                       0                
-  6   256   # massflowsink1.medium.p_bar
- -2  4.0753793424307685E+02  2.7314999999999998E+02  2.2731500000000001E+03
-  6   256   # massflowsink1.medium.sat.Tsat
- -2       0                 -9.9999999999999995E+59  9.9999999999999995E+59
-  6   388   # massflowsink1.ports[1].m_flow
- -2  3.0766592524156044E+05  6.1165700000000004E+02  1.0000000000000000E+08
-  6   260   # massflowsink1.ports[1].p
- -2  8.4207231129018925E+04 -1.0000000000000000E+10  1.0000000000000000E+10
-  6   260   # massflowsink1.ports[1].h_outflow
- -2       3                       1                       3                
-  6  1282   # massflowsink1.flowDirection
- -2       0                       0                       0                
-  6   769   # massflowsink1.use_m_flow_in
- -2       0                       0                       0                
-  6   769   # massflowsink1.use_T_in
- -2       0                       0                       0                
-  6   769   # massflowsink1.use_X_in
- -2       0                       0                       0                
-  6   769   # massflowsink1.use_C_in
- -2       0                 -100000                  100000                
-  6   256   # massflowsink1.m_flow
- -2  2.9314999999999998E+02  2.7314999999999998E+02  2.2731500000000001E+03
-  6   256   # massflowsink1.T
- -2       1                       0                       1                
-  6   256   # massflowsink1.X[1]
- -2       0                       0                       0                
-  6  1280   # massflowsink1.m_flow_in_internal
- -2  2.9314999999999998E+02       0                       0                
-  6  1280   # massflowsink1.T_in_internal
- -2       1                       0                       0                
-  6  1280   # massflowsink1.X_in_internal[1]
- -2  2.9316280113377314E+02       0                 1.0000000000000000E+100
+ -2  2.9316541587480197E+02       0                 1.0000000000000000E+100
   6   256   # circular_pipe.summary.T_effective
- -2  2.9316280113377314E+02  2.7314999999999998E+02  2.2731500000000001E+03
+ -2  2.9316541587480197E+02  2.7314999999999998E+02  2.2731500000000001E+03
   6   256   # circular_pipe.summary.T_max
  -2      50                       0                       0                
   6   256   # circular_pipe.summary.xpos[1]
@@ -797,6 +679,8 @@ double initialValue(484,6)
   6   256   # circular_pipe.summary.xpos_norm[2]
  -2       1                       0                       0                
   6   257   # circular_pipe.allowFlowReversal
+ -2 -5.6046355590387564E-08 -9.9999999999999995E+59  100000                
+  6   388   # circular_pipe.port_a.m_flow
  -2  1.0000000000000000E+06  6.1165700000000004E+02  1.0000000000000000E+08
   6   260   # circular_pipe.port_a.p
  -2       0                 -100000                  9.9999999999999995E+59
@@ -825,13 +709,13 @@ double initialValue(484,6)
   6   256   # circular_pipe.hs_start[1]
  -2       1                       0                       1                
   6   256   # circular_pipe.Xs_start[1, 1]
- -2  7.8406126910360854E+00       0                 1.0000000000000000E+100
+ -2  7.8413363271344281E+00       0                 1.0000000000000000E+100
   6   256   # circular_pipe.ms[1]
- -2 -1.6386688372199698E-07 -9.9999999999999995E+59 1.0000000000000000E+100
+ -2 -5.6046355590387564E-08 -9.9999999999999995E+59 1.0000000000000000E+100
   6   256   # circular_pipe.der(ms[1])
- -2  6.5749009493899392E+05       0                       0                
+ -2  6.5755064523965830E+05       0                       0                
   6   256   # circular_pipe.Us[1]
- -2 -1.3735068566177035E-02       0                       0                
+ -2 -4.7147890708443257E-03       0                       0                
   6   256   # circular_pipe.der(Us[1])
  -2       1                       0                       0                
   6  1281   # circular_pipe.initialize_p
@@ -953,11 +837,11 @@ double initialValue(484,6)
   1   280   # circular_pipe.flowModel.m_flow_small
  -1       1                       0                 1.0000000000000000E+100
   1   280   # circular_pipe.flowModel.dp_small
- -2 -1.6386688372199698E-05       0                       0                
+ -2 -5.6046355590387564E-06       0                       0                
   6   256   # circular_pipe.flowModel.Is[1]
  -2       0                       0                       0                
   6   256   # circular_pipe.flowModel.Ibs[1]
- -2  2.0844454742574143E-02       0                       0                
+ -2  7.1298333209928602E-03       0                       0                
   6   256   # circular_pipe.flowModel.Res[1]
  -2    3150                       0                       0                
   6  1280   # circular_pipe.flowModel.Re_center
@@ -975,13 +859,13 @@ double initialValue(484,6)
   1   280   # circular_pipe.flowModel.taus[2]
  -2       0                       0                       0                
   6   256   # circular_pipe.flowModel.I_flows[1]
- -2 -5.4375791077275011E+01       0                       0                
+ -2 -3.8452502096897312E+01       0                       0                
   6   256   # circular_pipe.flowModel.Fs_p[1]
- -2  6.9233407475843956E+05       0                       0                
+ -2  4.8959246263781429E+05       0                       0                
   6   256   # circular_pipe.flowModel.dps_fg[1]
  -2       0                       0                       0                
   6   256   # circular_pipe.flowModel.dps_K[1]
- -2  9.6339617621136759E+05       0                 1.0000000000000000E+100
+ -2  7.6065912306345825E+05       0                 1.0000000000000000E+100
   6   256   # circular_pipe.flowModel.dp_nominal
  -2  1.0000000000000001E-01       0                       0                
   6   256   # circular_pipe.flowModel.m_flow_nominal
@@ -995,13 +879,13 @@ double initialValue(484,6)
   6   256   # circular_pipe.flowModel.mu_nominal
  -2       0                       0                       0                
   6   257   # circular_pipe.flowModel.continuousFlowReversal
- -2  1.0009463561644226E-03       0                 1.0000000000000000E+100
+ -2  1.0008710470925455E-03       0                 1.0000000000000000E+100
   6   256   # circular_pipe.flowModel.mus[1]
  -2  1.0006894445521546E-03       0                  1.0000000000000000E+08
   6   256   # circular_pipe.flowModel.mus_a[1]
- -2  1.0012031355518573E-03       0                  1.0000000000000000E+08
+ -2  1.0010526176601172E-03       0                  1.0000000000000000E+08
   6   256   # circular_pipe.flowModel.mus_b[1]
- -2  9.9845500252028683E+02       0                 1.0000000000000000E+100
+ -2  9.9850110130988423E+02       0                 1.0000000000000000E+100
   6   256   # circular_pipe.flowModel.ds[1]
  -2  2.7120857975822059E+05       0                 1.0000000000000000E+100
   6  1280   # circular_pipe.flowModel.dp_fric_nominal
@@ -1033,9 +917,9 @@ double initialValue(484,6)
   6   256   # circular_pipe.flowModel.mediaProps[1].lambda
  -2  4.1819908465096423E+03       0                  1.0000000000000000E+07
   6   256   # circular_pipe.flowModel.mediaProps[1].cp
- -2  5.9966951204447838E-01       0                     500                
+ -2  5.9978339081931631E-01       0                     500                
   6   256   # circular_pipe.flowModel.mediaProps[2].lambda
- -2  4.1841431310381304E+03       0                  1.0000000000000000E+07
+ -2  4.1835115956862073E+03       0                  1.0000000000000000E+07
   6   256   # circular_pipe.flowModel.mediaProps[2].cp
  -2  9.9999999999999985E-03       0                 1.0000000000000000E+100
   6   256   # circular_pipe.flowModel.IN_con[1].diameter_a
@@ -1085,15 +969,15 @@ double initialValue(484,6)
   6   256   # circular_pipe.heatTransfer.CFs[1, 1]
  -2       1                       0                       2                
   6   258   # circular_pipe.heatTransfer.states_wall[1, 1].phase
- -2  8.4260792961706058E+04 -1.0000000000000000E+10  1.0000000000000000E+10
+ -2  8.4462473206187526E+04 -1.0000000000000000E+10  1.0000000000000000E+10
   6   256   # circular_pipe.heatTransfer.states_wall[1, 1].h
- -2  9.9829781331795232E+02       0                  100000                
+ -2  9.9838994952759310E+02       0                  100000                
   6   256   # circular_pipe.heatTransfer.states_wall[1, 1].d
- -2 -8.1933441860998477E-08       0                       0                
+ -2 -2.8023177795193779E-08       0                       0                
   6   256   # circular_pipe.heatTransfer.m_flows[1]
- -2  1.0419553685894277E-02       0                       0                
+ -2  3.5642700002508146E-03       0                       0                
   6   256   # circular_pipe.heatTransfer.Res[1]
- -2  6.9858099140488310E+00       0                       0                
+ -2  6.9823794689485386E+00       0                       0                
   6   256   # circular_pipe.heatTransfer.Prs[1]
  -2  9.9999999999999995E+59       0                       0                
   6   256   # circular_pipe.heatTransfer.alphas[1, 1]
@@ -1107,11 +991,11 @@ double initialValue(484,6)
   6  1280   # circular_pipe.heatTransfer.Re_center
  -2     850                       0                       0                
   6  1280   # circular_pipe.heatTransfer.Re_width
- -2  1.0012031355518573E-03       0                  1.0000000000000000E+08
+ -2  1.0010526176601172E-03       0                  1.0000000000000000E+08
   6   256   # circular_pipe.heatTransfer.mediums[1].mu
- -2  5.9966951204447838E-01       0                     500                
+ -2  5.9978339081931631E-01       0                     500                
   6   256   # circular_pipe.heatTransfer.mediums[1].lambda
- -2  4.1841431310381304E+03       0                  1.0000000000000000E+07
+ -2  4.1835115956862073E+03       0                  1.0000000000000000E+07
   6   256   # circular_pipe.heatTransfer.mediums[1].cp
  -2       1                       1                 1.0000000000000000E+100
   6   258   # circular_pipe.internalHeatGen.nV
@@ -1159,9 +1043,9 @@ double initialValue(484,6)
   6   256   # circular_pipe.traceMassTransfer.Re_lam
  -2    4000                    2300                 1.0000000000000000E+100
   6   256   # circular_pipe.traceMassTransfer.Re_turb
- -2 -8.1933441860998477E-08       0                       0                
+ -2 -2.8023177795193779E-08       0                       0                
   6   256   # circular_pipe.traceMassTransfer.m_flows[1]
- -2  1.0419553685894277E-02       0                       0                
+ -2  3.5642700002508146E-03       0                       0                
   6   256   # circular_pipe.traceMassTransfer.Res[1]
  -2      50                       0                       0                
   6   256   # circular_pipe.traceMassTransfer.xs[1]
@@ -1175,11 +1059,11 @@ double initialValue(484,6)
   6  1280   # circular_pipe.traceMassTransfer.Re_width
  -2       0                       0                       0                
   6  1282   # circular_pipe.traceMassTransfer.nC_noT
- -2  1.0012031355518573E-03       0                  1.0000000000000000E+08
+ -2  1.0010526176601172E-03       0                  1.0000000000000000E+08
   6   256   # circular_pipe.traceMassTransfer.mediums[1].mu
- -2  5.9966951204447838E-01       0                     500                
+ -2  5.9978339081931631E-01       0                     500                
   6   256   # circular_pipe.traceMassTransfer.mediums[1].lambda
- -2  4.1841431310381304E+03       0                  1.0000000000000000E+07
+ -2  4.1835115956862073E+03       0                  1.0000000000000000E+07
   6   256   # circular_pipe.traceMassTransfer.mediums[1].cp
  -2       1                       1                 1.0000000000000000E+100
   6   258   # circular_pipe.internalTraceGen.nV
@@ -1199,7 +1083,7 @@ double initialValue(484,6)
   6   258   # circular_pipe.momentumDynamics
  -2  9.8066499999999994E+00       0                       0                
   6   256   # circular_pipe.g_n
- -2  6.9343487157230577E+00       0                       0                
+ -2  4.9033250000000006E+00       0                       0                
   6   256   # circular_pipe.g_eff[1]
  -2       0                       0                       0                
   6   257   # circular_pipe.useInnerPortProperties
@@ -1227,6 +1111,8 @@ double initialValue(484,6)
   6   256   # circular_pipe.Ts_wallFM_start[2]
  -2       0                       0                       2                
   6   258   # circular_pipe.state_a.phase
+ -2  8.4858465235028241E+04 -1.0000000000000000E+10  1.0000000000000000E+10
+  6   256   # circular_pipe.state_a.h
  -2  9.9861227266492858E+02       0                  100000                
   6   256   # circular_pipe.state_a.d
  -2  2.9317177529042158E+02  2.7314999999999998E+02  2.2731500000000001E+03
@@ -1235,19 +1121,19 @@ double initialValue(484,6)
   6   256   # circular_pipe.state_a.p
  -2       0                       0                       2                
   6   258   # circular_pipe.state_b.phase
- -2  9.9829573454497472E+02       0                  100000                
+ -2  9.9838847472752320E+02       0                  100000                
   6   256   # circular_pipe.state_b.d
- -2  2.9317285518966986E+02  2.7314999999999998E+02  2.2731500000000001E+03
+ -2  2.9317253712194133E+02  2.7314999999999998E+02  2.2731500000000001E+03
   6   256   # circular_pipe.state_b.T
  -2       0                       0                       0                
   6   256   # circular_pipe.m_flows[2]
- -2 -1.3791884071911394E-02       0                       0                
+ -2 -4.7285297456705873E-03       0                       0                
   6   256   # circular_pipe.H_flows[1]
  -2       0                       0                       0                
   6   256   # circular_pipe.H_flows[2]
- -2 -1.0449877463615860E-06       0                       0                
+ -2 -3.5737757731703743E-07       0                       0                
   6   256   # circular_pipe.vs[1]
- -2  5.6815505734358455E-05       0                       0                
+ -2  1.3740674826261856E-05       0                       0                
   6   256   # circular_pipe.Wb_flows[1]
  -1       1                       0                       0                
   1   281   # circular_pipe.showName
@@ -1269,7 +1155,7 @@ double initialValue(484,6)
   6   256   # circular_pipe.dynColor[3]
  -2       1                       0                       0                
   6   257   # circular_pipe.calc_Wb
- -2  6.9343487157230577E+00       0                       0                
+ -2  4.9033250000000006E+00       0                       0                
   6   256   # circular_pipe.g_effFM[1]
  -2       0                       0                       0                
   6  1412   # circular_pipe.heatPorts_int[1, 1].Q_flow
@@ -1279,11 +1165,11 @@ double initialValue(484,6)
   6  1280   # circular_pipe.statesFM[1].p
  -2       1                       0                       2                
   6  1346   # circular_pipe.statesFM[2].phase
- -2  9.9829781331795232E+02       0                  100000                
+ -2  9.9838994952759310E+02       0                  100000                
   6  1280   # circular_pipe.statesFM[2].d
- -2 -2.0864179642736527E-05       0                       0                
+ -2 -7.1360436275970099E-06       0                       0                
   6  1280   # circular_pipe.statesFM[2].der(d)
- -2 -2.0893173670956106E-06       0                       0                
+ -2 -7.1459602720018014E-07       0                       0                
   6  1280   # circular_pipe.vsFM[1]
  -2     100                       0                       0                
   6  1280   # circular_pipe.dlengthsFM[1]
@@ -1323,17 +1209,17 @@ double initialValue(484,6)
   6   256   # circular_pipe.cal_coord_inlet[2]
  -2       0                       0                       0                
   6   256   # circular_pipe.cal_coord_inlet[3]
- -2  7.0710678118654741E+01       0                       0                
+ -2  8.5355339059327378E+01       0                       0                
   6   256   # circular_pipe.cal_coord_outlet[1]
- -2       0                       0                       0                
+ -2 -1.4644660940672626E+01       0                       0                
   6   256   # circular_pipe.cal_coord_outlet[2]
- -2  7.0710678118654755E+01       0                       0                
+ -2  5.0000000000000014E+01       0                       0                
   6   256   # circular_pipe.cal_coord_outlet[3]
- -2  3.5355339059327370E+01       0                       0                
+ -2  4.2677669529663689E+01       0                       0                
   6   256   # circular_pipe.coord[1, 1]
- -2       0                       0                       0                
+ -2 -7.3223304703363130E+00       0                       0                
   6   256   # circular_pipe.coord[1, 2]
- -2  3.5355339059327378E+01       0                       0                
+ -2  2.5000000000000007E+01       0                       0                
   6   256   # circular_pipe.coord[1, 3]
  -2       0                       0                       0                
   6   256   # circular_pipe.para_list[1]
@@ -1341,11 +1227,11 @@ double initialValue(484,6)
   6   256   # circular_pipe.para_list[2]
  -2       0                       0                       0                
   6   256   # circular_pipe.para_list[3]
- -2       0                       0                       0                
+ -2  7.8539816339744828E-01       0                       0                
   6   256   # circular_pipe.para_list[4]
  -2  7.8539816339744828E-01       0                       0                
   6   256   # circular_pipe.para_list[5]
- -2       0                       0                       0                
+ -2  7.8539816339744828E-01       0                       0                
   6   256   # circular_pipe.para_list[6]
  -2       0                       0                       0                
   6   256   # circular_pipe.para_list[7]
@@ -1377,11 +1263,11 @@ double initialValue(484,6)
   6   256   # circular_pipe.y
  -2       0                       0                       0                
   6   256   # circular_pipe.z
- -2       0                       0                       0                
+ -2  7.8539816339744828E-01       0                       0                
   6   256   # circular_pipe.theta_x
  -2  7.8539816339744828E-01       0                       0                
   6   256   # circular_pipe.theta_y
- -2       0                       0                       0                
+ -2  7.8539816339744828E-01       0                       0                
   6   256   # circular_pipe.theta_z
  -2       0                       0                       0                
   6   256   # circular_pipe.u_x
@@ -1425,27 +1311,27 @@ double initialValue(484,6)
   6   256   # circular_pipe.a_t_j[2, 2]
  -2  9.8066499999999994E+00       0                       0                
   6   256   # circular_pipe.a_t_j[2, 3]
- -2  6.9343487157230577E+00       0                       0                
+ -2  4.9033250000000006E+00       0                       0                
   6   256   # circular_pipe.a_flow_j[2]
- -2  7.0710678118654757E-01       0                       0                
+ -2  8.5355339059327362E-01       0                       0                
   6   256   # circular_pipe.flow_vector[1]
- -2       0                       0                       0                
+ -2 -1.4644660940672624E-01       0                       0                
   6   256   # circular_pipe.flow_vector[2]
- -2  7.0710678118654768E-01       0                       0                
+ -2  5.0000000000000011E-01       0                       0                
   6   256   # circular_pipe.flow_vector[3]
- -2  3.0766592524156044E+05  6.1165700000000004E+02  1.0000000000000000E+08
+ -2  5.1040753736218577E+05  6.1165700000000004E+02  1.0000000000000000E+08
   2   272   # circular_pipe.mediums[1].p
- -2 -4.5934191000693097E+01       0                       0                
+ -2 -1.5717624895472090E+01       0                       0                
   3   256   # circular_pipe.mediums[1].der(p)
- -2  8.4165169670948075E+04 -1.0000000000000000E+10  1.0000000000000000E+10
+ -2  8.4368193004891320E+04 -1.0000000000000000E+10  1.0000000000000000E+10
   2   272   # circular_pipe.mediums[1].h
- -2 -4.6005266577900543E-02       0                       0                
+ -2 -1.5741219536366865E-02       0                       0                
   3   256   # circular_pipe.mediums[1].der(h)
  -2       1                       0                       1                
   6   256   # circular_pipe.mediums[1].X[1]
- -2  8.3856979147902646E+04 -1.0000000000000000E+08  1.0000000000000000E+08
+ -2  8.3856962360388439E+04 -1.0000000000000000E+08  1.0000000000000000E+08
   6   256   # circular_pipe.mediums[1].u
- -2  8.0520303438420814E-07       0                       0                
+ -2 -1.9017089743552599E-06       0                       0                
   6   256   # circular_pipe.mediums[1].der(u)
  -2  4.6152311573456689E+02       0                  1.0000000000000000E+07
   6   256   # circular_pipe.mediums[1].R_s
@@ -1455,12 +1341,126 @@ double initialValue(484,6)
   6   257   # circular_pipe.mediums[1].preferredMediumStates
  -2       1                       0                       0                
   6   257   # circular_pipe.mediums[1].standardOrderComponents
- -2  2.0012801133773166E+01       0                       0                
+ -2  2.0015415874801988E+01       0                       0                
   6   256   # circular_pipe.mediums[1].T_degC
- -2  3.0766592524156047E+00       0                       0                
+ -2  5.1040753736218578E+00       0                       0                
   6   256   # circular_pipe.mediums[1].p_bar
- -2  4.0753793424307685E+02  2.7314999999999998E+02  2.2731500000000001E+03
+ -2  4.2576400063351105E+02  2.7314999999999998E+02  2.2731500000000001E+03
   6   256   # circular_pipe.mediums[1].sat.Tsat
+ -1       1                       0                       0                
+  1   281   # boundary.showName
+ -2       1                       0                       0                
+  6   258   # boundary.nPorts
+ -2  1.0000000000000000E+06       0                 1.0000000000000000E+100
+  6   256   # boundary.medium.p
+ -2  9.9861227266492858E+02       0                  100000                
+  6   256   # boundary.medium.d
+ -2  2.9317177529042158E+02  2.7314999999999998E+02  2.2731500000000001E+03
+  6   256   # boundary.medium.T
+ -2       1                       0                       1                
+  6   256   # boundary.medium.X[1]
+ -2  8.3857075579229830E+04 -1.0000000000000000E+08  1.0000000000000000E+08
+  6   256   # boundary.medium.u
+ -2  4.6152311573456689E+02       0                  1.0000000000000000E+07
+  6   256   # boundary.medium.R_s
+ -2  1.8015268000000001E-02  1.0000000000000000E-03  2.5000000000000000E-01
+  6   256   # boundary.medium.MM
+ -2       1                       0                       2                
+  6   258   # boundary.medium.state.phase
+ -2  1.0000000000000000E+06  6.1165700000000004E+02  1.0000000000000000E+08
+  6   256   # boundary.medium.state.p
+ -2       0                       0                       0                
+  6   257   # boundary.medium.preferredMediumStates
+ -2       1                       0                       0                
+  6   257   # boundary.medium.standardOrderComponents
+ -2  2.0021775290421601E+01       0                       0                
+  6   256   # boundary.medium.T_degC
+ -2      10                       0                       0                
+  6   256   # boundary.medium.p_bar
+ -2  1.0000000000000000E+06  6.1165700000000004E+02  1.0000000000000000E+08
+  6   256   # boundary.medium.sat.psat
+ -2  4.5303563239146672E+02  2.7314999999999998E+02  2.2731500000000001E+03
+  6   256   # boundary.medium.sat.Tsat
+ -2  1.0000000000000000E+06  6.1165700000000004E+02  1.0000000000000000E+08
+  6   260   # boundary.ports[1].p
+ -2       3                       1                       3                
+  6  1282   # boundary.flowDirection
+ -2       0                       0                       0                
+  6   769   # boundary.use_p_in
+ -2       0                       0                       0                
+  6   769   # boundary.use_T_in
+ -2       0                       0                       0                
+  6   769   # boundary.use_X_in
+ -2       0                       0                       0                
+  6   769   # boundary.use_C_in
+ -2  1.0000000000000000E+06  6.1165700000000004E+02  1.0000000000000000E+08
+  6   256   # boundary.p
+ -2  2.9314999999999998E+02  2.7314999999999998E+02  2.2731500000000001E+03
+  6   256   # boundary.T
+ -2       1                       0                       1                
+  6   256   # boundary.X[1]
+ -2  1.0000000000000000E+06       0                       0                
+  6  1280   # boundary.p_in_internal
+ -2  2.9314999999999998E+02       0                       0                
+  6  1280   # boundary.T_in_internal
+ -2       1                       0                       0                
+  6  1280   # boundary.X_in_internal[1]
+ -1       1                       0                       0                
+  1   281   # massflowsink1.showName
+ -2       1                       0                       0                
+  6   258   # massflowsink1.nPorts
+ -2  9.9838847472752320E+02       0                  100000                
+  6   256   # massflowsink1.medium.d
+ -2  2.9317253712194133E+02  2.7314999999999998E+02  2.2731500000000001E+03
+  6   256   # massflowsink1.medium.T
+ -2       1                       0                       1                
+  6   256   # massflowsink1.medium.X[1]
+ -2  8.3886749234460149E+04 -1.0000000000000000E+08  1.0000000000000000E+08
+  6   256   # massflowsink1.medium.u
+ -2  4.6152311573456689E+02       0                  1.0000000000000000E+07
+  6   256   # massflowsink1.medium.R_s
+ -2  1.8015268000000001E-02  1.0000000000000000E-03  2.5000000000000000E-01
+  6   256   # massflowsink1.medium.MM
+ -2       1                       0                       2                
+  6   322   # massflowsink1.medium.state.phase
+ -2       0                       0                       0                
+  6   257   # massflowsink1.medium.preferredMediumStates
+ -2       1                       0                       0                
+  6   257   # massflowsink1.medium.standardOrderComponents
+ -2  2.0022537121941355E+01       0                       0                
+  6   256   # massflowsink1.medium.T_degC
+ -2  5.1040753736218578E+00       0                       0                
+  6   256   # massflowsink1.medium.p_bar
+ -2  4.2576400063351105E+02  2.7314999999999998E+02  2.2731500000000001E+03
+  6   256   # massflowsink1.medium.sat.Tsat
+ -2       0                 -9.9999999999999995E+59  9.9999999999999995E+59
+  6   388   # massflowsink1.ports[1].m_flow
+ -2  5.1040753736218577E+05  6.1165700000000004E+02  1.0000000000000000E+08
+  6   260   # massflowsink1.ports[1].p
+ -2  8.4397980634143009E+04 -1.0000000000000000E+10  1.0000000000000000E+10
+  6   260   # massflowsink1.ports[1].h_outflow
+ -2       3                       1                       3                
+  6  1282   # massflowsink1.flowDirection
+ -2       0                       0                       0                
+  6   769   # massflowsink1.use_m_flow_in
+ -2       0                       0                       0                
+  6   769   # massflowsink1.use_T_in
+ -2       0                       0                       0                
+  6   769   # massflowsink1.use_X_in
+ -2       0                       0                       0                
+  6   769   # massflowsink1.use_C_in
+ -2       0                 -100000                  100000                
+  6   256   # massflowsink1.m_flow
+ -2  2.9314999999999998E+02  2.7314999999999998E+02  2.2731500000000001E+03
+  6   256   # massflowsink1.T
+ -2       1                       0                       1                
+  6   256   # massflowsink1.X[1]
+ -2       0                       0                       0                
+  6  1280   # massflowsink1.m_flow_in_internal
+ -2  2.9314999999999998E+02       0                       0                
+  6  1280   # massflowsink1.T_in_internal
+ -2       1                       0                       0                
+  6  1280   # massflowsink1.X_in_internal[1]
  -2  1.8015268000000001E-02  1.0000000000000000E-03  2.5000000000000000E-01
   6  1280   # _GlobalScope.Modelica.Media.Water.WaterIF97_ph.fluidConstants[1].molarMass
  -2  6.4709600000000000E+02       1                   10000                
@@ -1640,65 +1640,6 @@ Default nominal mass flow rate [kg/s]
 Regularization of zero flow for |m_flow| < eps_m_flow*m_flow_nominal
 Default small pressure drop for regularization of laminar and zero flow [Pa|bar]
 Default small mass flow rate for regularization of laminar and zero flow [kg/s]
-[:#(type=Boolean)]
-Number of ports [:#(type=Integer)]
-Absolute pressure of medium [Pa|bar]
-Density of medium [kg/m3|g/cm3]
-Temperature of medium [K|degC]
-Mass fractions (= (component mass)/total mass  m_i/m) [kg/kg]
-Specific internal energy of medium [J/kg]
-Gas constant (of mixture if applicable) [J/(kg.K)]
-Molar mass (of mixture or single fluid) [kg/mol]
-Phase of the fluid: 1 for 1-phase, 2 for two-phase, 0 for not known, e.g., interactive use [:#(type=Integer)]
-Pressure [Pa|bar]
-= true if StateSelect.prefer shall be used for the independent property variables of the medium [:#(type=Boolean)]
-If true, and reducedX = true, the last element of X will be computed from the other ones [:#(type=Boolean)]
-Temperature of medium in [degC] [degC;]
-Absolute pressure of medium in [bar] [bar]
-Saturation pressure [Pa|bar]
-Saturation temperature [K|degC]
-Mass flow rate from the connection point into the component [kg/s]
-Thermodynamic pressure in the connection point [Pa|bar]
-Specific thermodynamic enthalpy close to the connection point if m_flow < 0 [J/kg]
-Allowed flow direction [:#(type=Modelica.Fluid.Types.PortFlowDirection)]
-Get the pressure from the input connector [:#(type=Boolean)]
-Get the temperature from the input connector [:#(type=Boolean)]
-Get the composition from the input connector [:#(type=Boolean)]
-Get the trace substances from the input connector [:#(type=Boolean)]
-Fixed value of pressure [Pa|bar]
-Fixed value of temperature [K|degC]
-Fixed value of composition [kg/kg]
-Needed to connect to conditional connector [Pa]
-Needed to connect to conditional connector [K]
-Needed to connect to conditional connector [1]
-[:#(type=Boolean)]
-Number of ports [:#(type=Integer)]
-Density of medium [kg/m3|g/cm3]
-Temperature of medium [K|degC]
-Mass fractions (= (component mass)/total mass  m_i/m) [kg/kg]
-Specific internal energy of medium [J/kg]
-Gas constant (of mixture if applicable) [J/(kg.K)]
-Molar mass (of mixture or single fluid) [kg/mol]
-Phase of the fluid: 1 for 1-phase, 2 for two-phase, 0 for not known, e.g., interactive use [:#(type=Integer)]
-= true if StateSelect.prefer shall be used for the independent property variables of the medium [:#(type=Boolean)]
-If true, and reducedX = true, the last element of X will be computed from the other ones [:#(type=Boolean)]
-Temperature of medium in [degC] [degC;]
-Absolute pressure of medium in [bar] [bar]
-Saturation temperature [K|degC]
-Mass flow rate from the connection point into the component [kg/s]
-Thermodynamic pressure in the connection point [Pa|bar]
-Specific thermodynamic enthalpy close to the connection point if m_flow < 0 [J/kg]
-Allowed flow direction [:#(type=Modelica.Fluid.Types.PortFlowDirection)]
-Get the mass flow rate from the input connector [:#(type=Boolean)]
-Get the temperature from the input connector [:#(type=Boolean)]
-Get the composition from the input connector [:#(type=Boolean)]
-Get the trace substances from the input connector [:#(type=Boolean)]
-Fixed mass flow rate going out of the fluid port [kg/s]
-Fixed value of temperature [K|degC]
-Fixed value of composition [kg/kg]
-Needed to connect to conditional connector [kg/s]
-Needed to connect to conditional connector [K]
-Needed to connect to conditional connector [1]
 Unit cell mass averaged temperature [K|degC]
 Maximum temperature [K|degC]
 x-position for physical location reference
@@ -1706,6 +1647,7 @@ x-position for physical location reference
 x-position for physical location reference normalized by total length
 x-position for physical location reference normalized by total length
 = true to allow flow reversal, false restricts to design direction (port_a -> port_b) [:#(type=Boolean)]
+Mass flow rate from the connection point into the component [kg/s]
 Thermodynamic pressure in the connection point [Pa|bar]
 Mass flow rate from the connection point into the component [kg/s]
 Number of parallel components [1]
@@ -1921,6 +1863,7 @@ Index of control volume with representative state if useLumpedPressure [:#(type=
 [K|degC]
 [K|degC]
 Phase of the fluid: 1 for 1-phase, 2 for two-phase, 0 for not known, e.g., interactive use [:#(type=Integer)]
+Specific enthalpy [J/kg]
 Density [kg/m3|g/cm3]
 Temperature [K|degC]
 Pressure [Pa|bar]
@@ -2038,6 +1981,63 @@ If true, and reducedX = true, the last element of X will be computed from the ot
 Temperature of medium in [degC] [degC;]
 Absolute pressure of medium in [bar] [bar]
 Saturation temperature [K|degC]
+[:#(type=Boolean)]
+Number of ports [:#(type=Integer)]
+Absolute pressure of medium [Pa|bar]
+Density of medium [kg/m3|g/cm3]
+Temperature of medium [K|degC]
+Mass fractions (= (component mass)/total mass  m_i/m) [kg/kg]
+Specific internal energy of medium [J/kg]
+Gas constant (of mixture if applicable) [J/(kg.K)]
+Molar mass (of mixture or single fluid) [kg/mol]
+Phase of the fluid: 1 for 1-phase, 2 for two-phase, 0 for not known, e.g., interactive use [:#(type=Integer)]
+Pressure [Pa|bar]
+= true if StateSelect.prefer shall be used for the independent property variables of the medium [:#(type=Boolean)]
+If true, and reducedX = true, the last element of X will be computed from the other ones [:#(type=Boolean)]
+Temperature of medium in [degC] [degC;]
+Absolute pressure of medium in [bar] [bar]
+Saturation pressure [Pa|bar]
+Saturation temperature [K|degC]
+Thermodynamic pressure in the connection point [Pa|bar]
+Allowed flow direction [:#(type=Modelica.Fluid.Types.PortFlowDirection)]
+Get the pressure from the input connector [:#(type=Boolean)]
+Get the temperature from the input connector [:#(type=Boolean)]
+Get the composition from the input connector [:#(type=Boolean)]
+Get the trace substances from the input connector [:#(type=Boolean)]
+Fixed value of pressure [Pa|bar]
+Fixed value of temperature [K|degC]
+Fixed value of composition [kg/kg]
+Needed to connect to conditional connector [Pa]
+Needed to connect to conditional connector [K]
+Needed to connect to conditional connector [1]
+[:#(type=Boolean)]
+Number of ports [:#(type=Integer)]
+Density of medium [kg/m3|g/cm3]
+Temperature of medium [K|degC]
+Mass fractions (= (component mass)/total mass  m_i/m) [kg/kg]
+Specific internal energy of medium [J/kg]
+Gas constant (of mixture if applicable) [J/(kg.K)]
+Molar mass (of mixture or single fluid) [kg/mol]
+Phase of the fluid: 1 for 1-phase, 2 for two-phase, 0 for not known, e.g., interactive use [:#(type=Integer)]
+= true if StateSelect.prefer shall be used for the independent property variables of the medium [:#(type=Boolean)]
+If true, and reducedX = true, the last element of X will be computed from the other ones [:#(type=Boolean)]
+Temperature of medium in [degC] [degC;]
+Absolute pressure of medium in [bar] [bar]
+Saturation temperature [K|degC]
+Mass flow rate from the connection point into the component [kg/s]
+Thermodynamic pressure in the connection point [Pa|bar]
+Specific thermodynamic enthalpy close to the connection point if m_flow < 0 [J/kg]
+Allowed flow direction [:#(type=Modelica.Fluid.Types.PortFlowDirection)]
+Get the mass flow rate from the input connector [:#(type=Boolean)]
+Get the temperature from the input connector [:#(type=Boolean)]
+Get the composition from the input connector [:#(type=Boolean)]
+Get the trace substances from the input connector [:#(type=Boolean)]
+Fixed mass flow rate going out of the fluid port [kg/s]
+Fixed value of temperature [K|degC]
+Fixed value of composition [kg/kg]
+Needed to connect to conditional connector [kg/s]
+Needed to connect to conditional connector [K]
+Needed to connect to conditional connector [1]
 Molar mass [kg/mol]
 Critical temperature [K|degC]
 Critical pressure [Pa|bar]

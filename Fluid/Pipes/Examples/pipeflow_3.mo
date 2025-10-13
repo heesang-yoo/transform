@@ -21,13 +21,8 @@ TRANSFORM.Fluid.Pipes.GenericPipe_MultiTransferSurface_test3
         angle=1.5707963267949),
     initial_coord_inlet={0,0,0},
     initial_coord_outlet={0,0,100},
-    para_list = {
-  0, 0, 0,
-  0, Modelica.Constants.pi/4, 0,
-  0, 0, 0,
-  0, 0, 0,
-  0, 0, 0,
-  0, 0, 0})                          annotation (Placement(transformation(
+    para_list={0,0,0,Modelica.Constants.pi/4,Modelica.Constants.pi/4,Modelica.Constants.pi
+        /4,0,0,0,0,0,0,0,0,0,0,0,0}) annotation (Placement(transformation(
         origin={-34,-12},extent={{-10,-10},{10,10}},
         rotation=270)));
   replaceable package Medium = Modelica.Media.Water.StandardWater;

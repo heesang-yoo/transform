@@ -127,8 +127,8 @@ package DistributedVolume_1D_ver1
       final roughnesses=fill(roughness, nV),
       final surfaceAreas=transpose({fill(surfaceArea[i]/nV, nV) for i in 1:
           nSurfaces}),
-      final angles=fill(angle, nV),
       final dheights=fill(dheight/nV, nV));
+      //final angles=fill(angle, nV),
       annotation (Dialog(group="Inputs Elevation"),
                 Icon(coordinateSystem(preserveAspectRatio=false)), Diagram(
           coordinateSystem(preserveAspectRatio=false)));
